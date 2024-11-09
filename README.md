@@ -1,6 +1,6 @@
 # Afqeh 
 
-**Afqeh** is an educational application designed to assist children with autism in learning various topics interactively and engagingly. The app utilizes artificial intelligence to recognize images, generate prompts, and convert text to speech, enabling a multi-sensory learning experience tailored to each child's needs. The project integrates multiple tools and libraries to create a supportive environment for early education in Arabic.
+**Afqeh** is an educational application designed to assist children with autism in learning various topics interactively and engagingly. The app utilizes artificial intelligence to using images, and text to speech, enabling a multi-sensory learning experience tailored to each child's needs. The project integrates multiple tools and libraries to create a supportive environment for early education in Arabic.
 
 ## Table of Contents
 
