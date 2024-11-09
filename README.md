@@ -1,57 +1,56 @@
-# chat_image
-# chat_image
-requirements :
-linux sys 
+# Afqeh 
 
+**Afqeh** is an educational application designed to assist children with autism in learning various topics interactively and engagingly. The app utilizes artificial intelligence to recognize images, generate prompts, and convert text to speech, enabling a multi-sensory learning experience tailored to each child's needs. The project integrates multiple tools and libraries to create a supportive environment for early education in Arabic.
 
-                                How to run the chat_image project : 
-step1: installing ollama and model "nomic-embed-text"
-- run the command : : curl -fsSL https://ollama.com/install.sh | sh
-## install model "nomic-embed-text"
-- run the command : : ollama pull nomic-embed-text
+## Table of Contents
 
-step 2:create a virtual environment
-creating the virtual environment
-run the command : : python3 -m venv <name_of_virtual_environment>
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [File Structure](#file-structure)
+- [Dependencies](#dependencies)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
 
-activating the virtual environment
-run the command : : source <name_of_virtual_environment>/bin/activate
+## Project Overview
 
-step 3 :pull the project from github
-go to the project folder and run the command :
-run the command :git pull https://github.com/AbdulmalekAI/chat_image.git
+Afqeh aims to provide an accessible learning experience for children with autism, focusing on key educational areas such as colors, fruits, professions, and senses. The app encourages interaction through prompts, questions, and positive feedback, delivered in simple language and supportive tones. The ALLaM model supports interactions in Arabic, enhancing inclusivity in Arabic-speaking regions.
 
+## Features
 
-step 4 : installing python packages :
-run the command : : pip install -r requirements.txt
+- **Interactive Prompts**: Customizable prompts for various topics with supportive feedback for correct and incorrect answers.
+- **AI-Based Recognition**: Image recognition and labeling for educational images to assist with visual learning.
+- **Text-to-Speech**: Converts written prompts and responses into audio, making the app accessible for young learners.
+- **User-Friendly Interface**: A simple, engaging interface that promotes ease of use for children and parents.
 
+## File Structure
 
-step5:
-- change the path of the database  in the create_db.py 
-persist_directory = "/home/abdalmi/Desktop/SA/the_project/chroma" 
-persist_directory = "<here is the path of the database>/chroma"
+The main files for this project include:
 
-- change the path of the images in the image_loader.py file
-image_folder_path = "/home/abdalmi/Desktop/SA/the_project/images/"
-image_folder_path = "<here is the path of the images>/images/"
+1. **prompts.json**
+   - Contains structured educational prompts and feedback templates across various topics, such as:
+     - **Colors**: Introducing colors with prompts like "What color is the sky?"
+     - **Fruits**: Engaging questions on common fruits, e.g., "Which fruit is yellow and rich in vitamins?"
+     - **Professions**: Questions about familiar professions, e.g., "Who helps put out fires?"
+   - Each topic provides feedback for correct and retry responses to encourage participation.
 
-- change of the persistence directory in the main.py file
-persist_directory = "/home/abdulmalek-alsalmi/Desktop/SA/the_project/chroma"
-persist_directory = "<here is the path of the database>/chroma"
+2. **requirements.txt**
+   - Lists the dependencies required to run the application. Key libraries include:
+     - `langchain`, `SpeechRecognition`, and `pydub` for AI interaction and audio processing.
+     - `fastapi` and `Flask` for building web interfaces.
+     - `numpy` and `pillow` for numerical and image processing.
 
--
+3. **names.txt**
+   - Contains a list of Arabic vocabulary words covering themes like:
+     - Professions, body parts, daily activities, clothing items, and transportation.
+   - These terms support vocabulary expansion for young learners in an engaging, topic-based structure.
 
-change the path of the 
+## Dependencies
 
+To set up and run Afqeh, the following dependencies are required (refer to `requirements.txt` for the full list):
 
-
-step 6 : run the project:
-run the command :
-python3 main.py
-
-
-
-
-
-
-
+- `fastapi` & `Flask` - Web frameworks for serving content.
+- `langchain`, `huggingface-hub` - AI and language model integration.
+- `SpeechRecognition`, `pydub`, `gTTS` - Audio processing libraries.
+- `pillow`, `numpy` - Image and numerical processing tools.
